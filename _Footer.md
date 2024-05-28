@@ -1,0 +1,34 @@
+# Discord Bot 프로젝트
+
+이 프로젝트는 Discord 봇을 구현한 것입니다. 이 봇은 다양한 명령어를 통해 사용자에게 유용한 정보를 제공하고, 재미있는 기능들을 수행합니다.
+
+## 주요 기능
+- `ping`: pong으로 응답합니다.
+- `flip`: 동전을 뒤집고 결과를 보여줍니다.
+- `시간`: 현재 시간을 보여줍니다.
+- `날씨 <도시명>`: 지정된 도시의 날씨를 보여줍니다.
+- `joke`: 무작위 농담을 보여줍니다.
+- `quote`: 무작위 명언을 보여줍니다.
+- `remind <시간(분)> <메시지>`: 지정된 시간 후에 메시지를 보냅니다.
+- `뉴스 <키워드>`: 지정된 키워드에 대한 최신 뉴스를 보여줍니다.
+
+## 시작하기
+봇을 실행하기 위한 단계는 [시작하기](./Getting-Started) 페이지를 참조하세요.
+
+# 시작하기
+
+이 페이지에서는 Discord 봇을 설정하고 실행하는 방법에 대해 설명합니다.
+
+## 요구 사항
+- Python 3.7 이상
+- Discord 개발자 계정
+- OpenAI API 키
+
+## 설치
+다음 명령어를 사용하여 필요한 패키지를 설치합니다:
+
+```bash
+pip install discord.py requests openai
+
+set OPENAI_API_KEY=your_openai_api_key
+set DISCORD_BOT_TOKEN=your_discord_bot_token
