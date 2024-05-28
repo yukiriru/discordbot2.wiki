@@ -25,7 +25,8 @@
 
 ## 참고
 
-- https://discord.com/developers/docs/intro
+- https://discord.com/developers/docs/intro [디스코드 개발자]
+- https://github.com/Rapptz/discord.py [discord.py 라이브러리 GitHub]
 
 
 ## 설치
