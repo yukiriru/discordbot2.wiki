@@ -15,8 +15,14 @@
 
 ## 요구 사항
 - Python 3.7 이상
-- Discord 개발자 계정
+- Discord 개발자 & Discord bot API
 - OpenAI API 키
+
+
+## 참고
+
+- https://discord.com/developers/docs/intro
+
 
 ## 설치
 다음 명령어를 사용하여 필요한 패키지를 설치합니다:
