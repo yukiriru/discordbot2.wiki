@@ -27,13 +27,3 @@
 
 - https://discord.com/developers/docs/intro [디스코드 개발자]
 - https://github.com/Rapptz/discord.py [discord.py 라이브러리 GitHub]
-
-
-## 설치
-다음 명령어를 사용하여 필요한 패키지를 설치합니다:
-
-```bash
-pip install discord.py requests openai
-
-set OPENAI_API_KEY=your_openai_api_key
-set DISCORD_BOT_TOKEN=your_discord_bot_token
