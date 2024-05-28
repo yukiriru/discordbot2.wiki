@@ -19,6 +19,9 @@
 - OpenAI API 키
 
 
+## 사용 프로그램
+- pycharm
+
 ## 참고
 
 - https://discord.com/developers/docs/intro
